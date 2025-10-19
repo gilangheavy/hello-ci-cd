@@ -1,0 +1,24 @@
+# Your workflow name
+name: Learn GitHub Actions
+
+# When will this workflow run?
+on: [push] # Every time someone does a git push
+
+# What jobs need to be done?
+jobs:
+  # Job name (can be anything)
+  first-job:
+    # What virtual machine will be used?
+    runs-on: ubuntu-latest
+
+    # Steps to be executed
+    steps:
+      # Step 1: Display text
+      - name: Say Hello
+        run: echo "Hello World! My first workflow ran successfully!"
+
+      # Step 2: Display multi-line text
+      - name: Show System Information
+        run: |
+          echo "I am running on the operating system:"
+          uname -a
